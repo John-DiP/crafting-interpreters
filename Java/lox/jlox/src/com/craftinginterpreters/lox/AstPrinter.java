@@ -1,4 +1,4 @@
-/* won't need this method
+
 package com.craftinginterpreters.lox;
 
 class AstPrinter implements Expr.Visitor<String> {
@@ -54,4 +54,4 @@ class AstPrinter implements Expr.Visitor<String> {
 	}
 }
 
-*/
+
